@@ -30,14 +30,16 @@
 * Configured firmware to register keyboard inputs and provide full keyboard functionality.
 
 ### Project Gallery:
+* Initial 3x3 Prototype:
+![Prototype](https://github.com/DXie808/DX50/blob/main/Images/3x3%20Prototype.jpg)
 * Schematic:
 ![Schematic](https://github.com/DXie808/DX50/blob/main/Images/Schematic.png)
 * PCB Footprint:
 ![PCB Footprint](https://github.com/DXie808/DX50/blob/main/Images/PCB.png)
 * PCB 3D Model:
 ![PCB 3D Model](https://github.com/DXie808/DX50/blob/main/Images/PCB%203D%20Model.png)
-* Physical Prototype:
-![Physical Prototype](https://github.com/DXie808/DX50/blob/main/Images/Physical%20Prototype.jpg)
+* Final Product:
+![Physical Product](https://github.com/DXie808/DX50/blob/main/Images/Physical%20Product.jpg)
 
 ### Credits and References:
 * MX Mechanical Switch Footprints: Sourced from Joe Scotto's [ScottoKiCad Library](https://github.com/joe-scotto/scottokeebs/tree/main/Extras/ScottoKicad).
