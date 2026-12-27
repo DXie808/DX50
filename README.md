@@ -39,7 +39,7 @@
 * PCB 3D Model:
 ![PCB 3D Model](https://github.com/DXie808/DX50/blob/main/Images/PCB%203D%20Model.png)
 * Final Product:
-![Final Product](https://github.com/DXie808/DX50/blob/main/Images/Physical%20Product.jpg)
+![Final Product](https://raw.githubusercontent.com/DXie808/DX50/main/Images/Physical%20Product.jpg)
 
 ### Credits and References:
 * MX Mechanical Switch Footprints: Sourced from Joe Scotto's [ScottoKiCad Library](https://github.com/joe-scotto/scottokeebs/tree/main/Extras/ScottoKicad).
